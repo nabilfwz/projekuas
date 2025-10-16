@@ -46,7 +46,7 @@ public class HomeMhs extends javax.swing.JFrame {
         panel_load = new javax.swing.JPanel();
         namaLabel = new javax.swing.JLabel();
         topPanel = new javax.swing.JPanel();
-        simanisLabel = new javax.swing.JLabel();
+        simakomLabel = new javax.swing.JLabel();
         logoutButton = new javax.swing.JButton();
         jLabel1 = new javax.swing.JLabel();
 
@@ -135,8 +135,8 @@ public class HomeMhs extends javax.swing.JFrame {
 
         topPanel.setBorder(javax.swing.BorderFactory.createEtchedBorder());
 
-        simanisLabel.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
-        simanisLabel.setText("SIMAKOM");
+        simakomLabel.setFont(new java.awt.Font("Segoe UI", 1, 24)); // NOI18N
+        simakomLabel.setText("SIMAKOM");
 
         logoutButton.setFont(new java.awt.Font("Yu Gothic UI", 1, 14)); // NOI18N
         logoutButton.setText("Logout");
@@ -156,7 +156,7 @@ public class HomeMhs extends javax.swing.JFrame {
                 .addGap(30, 30, 30)
                 .addComponent(jLabel1)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(simanisLabel)
+                .addComponent(simakomLabel)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                 .addComponent(logoutButton)
                 .addGap(21, 21, 21))
@@ -168,7 +168,7 @@ public class HomeMhs extends javax.swing.JFrame {
                 .addGroup(topPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(topPanelLayout.createSequentialGroup()
                         .addGap(8, 8, 8)
-                        .addComponent(simanisLabel))
+                        .addComponent(simakomLabel))
                     .addGroup(topPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                         .addComponent(logoutButton)
                         .addComponent(jLabel1)))
@@ -282,7 +282,7 @@ public class HomeMhs extends javax.swing.JFrame {
     private javax.swing.JPanel panel_load;
     private javax.swing.JToggleButton peminjamanSayaToggleButton;
     private javax.swing.JToggleButton peminjamanToggleButton;
-    private javax.swing.JLabel simanisLabel;
+    private javax.swing.JLabel simakomLabel;
     private javax.swing.JPanel topPanel;
     // End of variables declaration//GEN-END:variables
     private String userLoginNama;
